@@ -8,6 +8,17 @@
 */
 
 // Start coding here
+function calculateAverageScore(scores, classNumber) {
+  let sum = 0;
+  let count = 0;
+  for (const arr of scores) {
+    if (arr.classNumber === classNumber) {
+      sum += arr.mathScore;
+      count++;
+    }
+  }
+  return sum / count;
+}
 
 const scores = [
   { firstname: "Isabel", lastname: "Moore", classNumber: 3, mathScore: 78 },

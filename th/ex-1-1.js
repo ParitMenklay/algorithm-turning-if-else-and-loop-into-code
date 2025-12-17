@@ -12,3 +12,13 @@ console.log(sumPositiveNumbers(numbers1)); // 35
 
 const number2 = [0, -4, -1, -5, 6, 5, 0];
 console.log(sumPositiveNumbers(number2)); // 11
+
+function sumPositiveNumbers(numbers) {
+  let sum = 0;
+  for (const number of numbers) {
+    if (number > 0) {
+      sum += number;
+    }
+  }
+  return sum;
+}

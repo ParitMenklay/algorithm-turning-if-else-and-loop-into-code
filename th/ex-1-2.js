@@ -12,3 +12,17 @@ console.log(countNumbers(numbers1)); // { positive: 4, negative: 2, zero: 3 }
 
 const number2 = [0, -4, -1, -5, 6, 0];
 console.log(countNumbers(number2)); // { positive: 1, negative: 3, zero: 2 }
+
+function countNumbers(numbers) {
+  const objNumber = { positive: 0, negative: 0, zero: 0 };
+  for (const number of numbers) {
+    if (number > 0) {
+      objNumber.positive++;
+    } else if (number < 0) {
+      objNumber.negative++;
+    } else {
+      objNumber.zero++;
+    }
+  }
+  return objNumber;
+}
